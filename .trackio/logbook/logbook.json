@@ -5,7 +5,7 @@
   "space_id": "ramgopal-reddy/repro-detecting-contextual-hallucinations-in-large-language-models-with-frequency-aware-attentio",
   "paper": null,
   "tags": [],
-  "updated_at": "2026-07-19T16:10:58+00:00",
+  "updated_at": "2026-07-19T16:22:48+00:00",
   "root": {
     "slug": "index",
     "title": "Reproduction: Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention",
@@ -44,5 +44,5 @@
     ]
   },
   "agent_view_tokens": 1281,
-  "revision": "1784477458676406076"
+  "revision": "1784478168506005723"
 }
