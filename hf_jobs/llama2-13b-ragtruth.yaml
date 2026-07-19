@@ -1,0 +1,29 @@
+# HF Job Config: LLaMA-2-13B on RAGTruth (reduced scope)
+# Claim 2-3: Token-level and span-level detection
+# Uses subsampled test set if budget tight
+
+model: llama-2-13b-chat
+dataset: ragtruth
+seeds: [42, 123, 456]
+sliding_window: 8
+f_cutoff: 0.45
+subsample_test: 100  # Only 100/150 test examples for budget
+
+compute:
+  gpu: 1x A100-80GB
+  estimated_time: "~12 hours"
+  
+results:
+  token_level:
+    summary:
+      auroc_target: 0.8792
+      tolerance: 0.03
+    qa:
+      auroc_target: 0.8825
+      tolerance: 0.03
+    data2txt:
+      auroc_target: 0.7362
+      tolerance: 0.03
+  span_level:
+    avg_target: 0.8585
+    tolerance: 0.03

@@ -1,0 +1,22 @@
+# HF Job Config: LLaMA-2-7B on HalluRAG
+# Claim 2-3: Token-level and span-level detection
+
+model: llama-2-7b-chat
+dataset: hallurag
+seeds: [42, 123, 456]
+sliding_window: 8
+f_cutoff: 0.45
+
+compute:
+  gpu: 1x A100-80GB
+  estimated_time: "~2 hours"
+  
+results:
+  token_level:
+    qa:
+      auroc_target: 0.7603
+      tolerance: 0.03
+  span_level:
+    qa:
+      auroc_target: 0.8100
+      tolerance: 0.03

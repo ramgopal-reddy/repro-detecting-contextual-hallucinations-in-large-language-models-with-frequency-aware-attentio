@@ -1,0 +1,28 @@
+# HF Job Config: LLaMA-2-7B on RAGTruth
+# Claim 2-3: Token-level and span-level detection
+# Claim 5: Ablation (top-K heads)
+
+model: llama-2-7b-chat
+dataset: ragtruth
+seeds: [42, 123, 456]
+sliding_window: 8
+f_cutoff: 0.45
+
+compute:
+  gpu: 1x A100-80GB
+  estimated_time: "~6 hours"
+  
+results:
+  token_level:
+    summary:
+      auroc_target: 0.8584
+      tolerance: 0.03
+    qa:
+      auroc_target: 0.8595
+      tolerance: 0.03
+    data2txt:
+      auroc_target: 0.7426
+      tolerance: 0.03
+  span_level:
+    avg_target: 0.8412
+    tolerance: 0.03

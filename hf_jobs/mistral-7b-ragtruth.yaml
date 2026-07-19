@@ -1,0 +1,27 @@
+# HF Job Config: Mistral-7B on RAGTruth
+# Claim 2-3: Token-level and span-level detection
+
+model: mistral-7b-instruct
+dataset: ragtruth
+seeds: [42, 123, 456]
+sliding_window: 8
+f_cutoff: 0.45
+
+compute:
+  gpu: 1x A100-80GB
+  estimated_time: "~6 hours"
+  
+results:
+  token_level:
+    summary:
+      auroc_target: 0.9099
+      tolerance: 0.03
+    qa:
+      auroc_target: 0.8863
+      tolerance: 0.03
+    data2txt:
+      auroc_target: 0.8037
+      tolerance: 0.03
+  span_level:
+    avg_target: 0.8812
+    tolerance: 0.03
