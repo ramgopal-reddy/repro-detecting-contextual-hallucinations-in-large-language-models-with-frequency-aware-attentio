@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "title": "Reproduction: Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention",
+  "emoji": "🎯",
+  "space_id": "ramgopal-reddy/repro-detecting-contextual-hallucinations-in-large-language-models-with-frequency-aware-attentio",
+  "paper": null,
+  "tags": [],
+  "updated_at": "2026-07-19T16:10:58+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Reproduction: Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "claim-1-equation-6-implementation",
+        "title": "Claim 1: Equation 6 Implementation",
+        "file": "pages/claim-1-equation-6-implementation/page.md",
+        "children": []
+      },
+      {
+        "slug": "claims-2-3-token-and-span-level-detection",
+        "title": "Claims 2-3: Token and Span Level Detection",
+        "file": "pages/claims-2-3-token-and-span-level-detection/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-4-baseline-comparison",
+        "title": "Claim 4: Baseline Comparison",
+        "file": "pages/claim-4-baseline-comparison/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-5-ablation-studies",
+        "title": "Claim 5: Ablation Studies",
+        "file": "pages/claim-5-ablation-studies/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 1281,
+  "revision": "1784477458676406076"
+}
